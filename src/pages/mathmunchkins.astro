@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+
+const email = 'timsina.anish@gmail.com';
+---
+
+<Base
+  title="MathMunchkins · Help and privacy"
+  description="Help and the privacy policy for MathMunchkins, a math, reading and painting app for young children. The app collects no data."
+>
+  <section class="mm-hero">
+    <p class="eyebrow mono">For grown-ups</p>
+    <h1 class="grad-text">MathMunchkins</h1>
+    <p class="intro">
+      A math, reading and painting app for young children, made by Anish Timsina.
+      It works without the internet and has no ads, logins or purchases.
+    </p>
+    <p class="intro"><a href="#help">Help</a> · <a href="#privacy">Privacy policy</a></p>
+  </section>
+
+  <section id="help" class="mm">
+    <h2>Help</h2>
+    <h3>How do I open the grown-up area?</h3>
+    <p>Tap the lock on the world map and answer the multiplication question. You can add children, set a time limit and change the level of each game there.</p>
+    <h3>The narrator does not say my child's name.</h3>
+    <p>The app has recordings of about two thousand names. If yours is missing, open the grown-up area, edit your child and record the name yourself.</p>
+    <h3>There is no sound.</h3>
+    <p>Check the volume and the silent switch first. Then check Spoken instructions, Music and Sound effects in the grown-up area.</p>
+    <h3>Something else is wrong, or I have an idea.</h3>
+    <p>Write to <a href={`mailto:${email}`}>{email}</a>. Please leave out your child's full name and other private details.</p>
+  </section>
+
+  <section id="privacy" class="mm">
+    <h2>Privacy policy</h2>
+    <p class="dim">Effective December 24, 2026</p>
+
+    <h3>The short version</h3>
+    <p>The app does not collect any data. Everything it saves stays on your device, and the app sends nothing to us or to anyone else. It has no ads, analytics, logins or in-app purchases. It does not use the internet.</p>
+
+    <h3>What the app saves on your device</h3>
+    <p>The app saves these things so that it can work:</p>
+    <ul>
+      <li>the name, age and buddy you enter for each child</li>
+      <li>stars, stickers, hats, levels and recent answers in each game</li>
+      <li>how long each child played on each day, for up to 60 days of play</li>
+      <li>the choices you make in the grown-up area</li>
+      <li>your child's paintings, with the date of each one</li>
+      <li>a recording of your child's name, if you choose to make one</li>
+    </ul>
+    <p>You can enter a nickname in place of a real name. We cannot see any of this. It never reaches us.</p>
+
+    <h3>The microphone</h3>
+    <p>A grown-up can record how a child's name is said, and the narrator then uses that recording. The button is in the grown-up area, behind a multiplication question. Your device asks for permission before the first recording.</p>
+    <p>A recording lasts three seconds at most. The screen shows a red stop button while the microphone is on. The app uses the microphone for nothing else and does not listen at other times.</p>
+    <p>You can take back permission at any time. Open Settings on your device, find the app and turn off Microphone. The rest of the app keeps working.</p>
+
+    <h3>Photos</h3>
+    <p>The app cannot look at your photo library. If you save a painting to Photos, your device asks for permission to add that one kind of item.</p>
+
+    <h3>When something can leave the app</h3>
+    <p><strong>You share a painting.</strong> The share button is behind the multiplication question. The painting then goes wherever you send it, such as Photos, Messages or Mail. The company that runs the service you pick has its own privacy policy.</p>
+    <p><strong>You back up your device.</strong> If you use iCloud Backup or back up to a computer, the backup can include the app's files. You and Apple control that backup. We have no access to it.</p>
+    <p><strong>You share analytics with developers.</strong> Your device has a setting that lets Apple pass crash reports and usage figures to app makers. Apple collects those, and the app does not. You can turn the setting off under Privacy &amp; Security in Settings.</p>
+
+    <h3>How long the data is kept</h3>
+    <p>The data stays until you delete it. We have no copy to delete.</p>
+
+    <h3>How to delete it</h3>
+    <ul>
+      <li><strong>One painting:</strong> open it in the gallery and tap "Bin it".</li>
+      <li><strong>A child's progress:</strong> open the grown-up area and tap the reset button. Paintings and settings stay.</li>
+      <li><strong>A recording:</strong> edit the child in the grown-up area and tap "Remove your recording". The app also deletes a recording by itself once no child in the app has that name.</li>
+      <li><strong>A child:</strong> edit the child and choose "Delete this child". This erases their progress, their paintings and the recording of their name. The recording stays only if another child in the app has the same name.</li>
+      <li><strong>Everything:</strong> delete the app from your device. Older backups may still hold a copy until you delete them.</li>
+    </ul>
+
+    <h3>Children's privacy</h3>
+    <p>The app is made for children, and we do not collect personal information from them. If you think the app has done something this policy does not describe, please write to us.</p>
+
+    <h3>Changes</h3>
+    <p>If the app starts to handle data in a new way, we will change this page and its date before that version is released.</p>
+
+    <h3>Contact</h3>
+    <p>Questions are welcome at <a href={`mailto:${email}`}>{email}</a>.</p>
+  </section>
+
+  <style>
+    .mm-hero { padding: 5rem 0 1rem; }
+    .eyebrow { color: var(--accent); margin-bottom: 0.8rem; }
+    .mm-hero h1 { font-size: clamp(2.3rem, 7vw, 4rem); }
+    .intro { color: var(--text-dim); margin-top: 0.9rem; max-width: 56ch; }
+    .mm { padding: 2.2rem 0; scroll-margin-top: 4rem; }
+    .mm:last-of-type { padding-bottom: 5rem; }
+    .mm h3 { font-size: 1.08rem; margin: 1.7rem 0 0.4rem; }
+    .mm ul { padding-left: 1.2rem; margin: 0.6rem 0; max-width: 62ch; }
+    .mm li { margin-bottom: 0.4rem; }
+  </style>
+</Base>
