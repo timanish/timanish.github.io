@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+
+const email = 'timsina.anish@gmail.com';
+---
+
+<Base
+  title="KtmRun · Help and privacy"
+  description="Help and the privacy policy for KtmRun, a running game through the streets of Kathmandu. The game has no accounts and shows adverts that are not personalised."
+>
+  <section class="kr-hero">
+    <p class="eyebrow mono">Help and privacy</p>
+    <h1 class="grad-text">KtmRun</h1>
+    <p class="intro">
+      A running game through the old streets of Kathmandu, out to the villages and up to the snow, made by Anish Timsina.
+      It is for children and grown-ups. It has no logins and nothing to buy.
+    </p>
+    <p class="intro"><a href="#help">Help</a> · <a href="#privacy">Privacy policy</a></p>
+  </section>
+
+  <section id="help" class="kr">
+    <h2>Help</h2>
+    <h3>How do I play?</h3>
+    <p>Swipe up to jump and swipe down to slide. Swipe left or right to change to another path. A second swipe up in the air is a front flip, and a tap in the air is a back flip.</p>
+    <h3>How do I get the other runners?</h3>
+    <p>Cards lie in the street, one in every stretch. Enough cards for a runner unlock that runner. The runners differ in looks only.</p>
+    <h3>Why do I see an advert?</h3>
+    <p>There are two kinds, and neither comes during a run. You can choose to watch one at the end of a run for a gift. Now and then one comes between two runs, and you can close it.</p>
+    <h3>There is no sound.</h3>
+    <p>Check the volume and the silent switch first. Then check the round sound button at the top of the home screen.</p>
+    <h3>Something else is wrong, or I have an idea.</h3>
+    <p>Write to <a href={`mailto:${email}`}>{email}</a>.</p>
+  </section>
+
+  <section id="privacy" class="kr">
+    <h2>Privacy policy</h2>
+    <p class="dim">Effective January 1, 2027</p>
+
+    <h3>The short version</h3>
+    <p>We do not collect any data about you. The game has no accounts, and your progress stays on your device. The game shows adverts from Google AdMob. To do that, Google receives some technical data from your device. The adverts are not personalised.</p>
+
+    <h3>What the game saves on your device</h3>
+    <ul>
+      <li>the runner you chose, and the cards and runners you have collected</li>
+      <li>your best scores, your longest run and the stars of each journey</li>
+      <li>the list of errands and how far you have come with it</li>
+      <li>which hints you have already seen, and your sound setting</li>
+      <li>how many runs you have played and when you last saw an advert, so that adverts stay rare</li>
+    </ul>
+    <p>We cannot see any of this. It never reaches us.</p>
+
+    <h3>Adverts</h3>
+    <p>The adverts come from Google AdMob. When the game asks for an advert, Google receives data such as your IP address, the model and system of your device, and which adverts you saw or tapped. Google uses this to deliver adverts, to count them and to prevent fraud.</p>
+    <p>The game tells Google to treat every request as if a child may be watching. That means:</p>
+    <ul>
+      <li>adverts are not chosen from your interests or from what you do in other apps</li>
+      <li>the advertising identifier of your device is not sent</li>
+      <li>only adverts rated for a general audience are asked for</li>
+    </ul>
+    <p>The game does not ask for permission to track you, because it does not track you.</p>
+    <p>Google describes how it handles this data in its <a href="https://policies.google.com/privacy">privacy policy</a> and on its page about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+
+    <h3>What the game does not do</h3>
+    <p>It has no accounts, analytics of our own, in-app purchases, chat or leaderboards. It does not use the camera, the microphone, your contacts, your photos or your location.</p>
+
+    <h3>When something else can leave your device</h3>
+    <p><strong>You back up your device.</strong> If you use iCloud Backup or back up to a computer, the backup can include the game's saved progress. You and Apple control that backup. We have no access to it.</p>
+    <p><strong>You share analytics with developers.</strong> Your device has a setting that lets Apple pass crash reports and usage figures to app makers. Apple collects those, and the game does not. You can turn the setting off under Privacy &amp; Security in Settings.</p>
+
+    <h3>How long the data is kept and how to delete it</h3>
+    <p>Your progress stays on your device until you delete the game. We have no copy to delete. For the data that Google receives through adverts, Google's privacy policy says how long it is kept and how to ask about it.</p>
+
+    <h3>Children's privacy</h3>
+    <p>Children play this game too. We do not collect personal information from anyone, and the adverts are set up as described above. If you think the game has done something this policy does not describe, please write to us.</p>
+
+    <h3>Changes</h3>
+    <p>If the game starts to handle data in a new way, we will change this page and its date before that version is released.</p>
+
+    <h3>Contact</h3>
+    <p>Questions are welcome at <a href={`mailto:${email}`}>{email}</a>.</p>
+  </section>
+
+  <style>
+    .kr-hero { padding: 5rem 0 1rem; }
+    .eyebrow { color: var(--accent); margin-bottom: 0.8rem; }
+    .kr-hero h1 { font-size: clamp(2.3rem, 7vw, 4rem); }
+    .intro { color: var(--text-dim); margin-top: 0.9rem; max-width: 56ch; }
+    .kr { padding: 2.2rem 0; scroll-margin-top: 4rem; }
+    .kr:last-of-type { padding-bottom: 5rem; }
+    .kr h3 { font-size: 1.08rem; margin: 1.7rem 0 0.4rem; }
+    .kr ul { padding-left: 1.2rem; margin: 0.6rem 0; max-width: 62ch; }
+    .kr li { margin-bottom: 0.4rem; }
+  </style>
+</Base>
